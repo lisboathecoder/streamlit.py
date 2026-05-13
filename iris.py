@@ -1,6 +1,6 @@
 import pickle
 import numpy as np
-import Streamlit as st
+import streamlit as st
 from sklearn.datasets import load_iris
 
 st.title("Previsão de Espécie - Base Iris")
@@ -15,7 +15,7 @@ target_names = iris.target_names
 st.write("### Insira os valores das caractéristicas")
 input_data = []
 for feature in feature_names:
-    value = st.number_input(f"Insira o valor para {feature}", min_value = 0.0, max_value = 30.0, stop = 0.1)
+    value = st.number_input(f"Insira o valor para {feature}", min_value = 0.0, max_value = 30.0, step = 0.1)
     input_data.append(value)
 
 

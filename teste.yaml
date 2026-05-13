@@ -1,0 +1,8 @@
+path: ./
+train: capacete/train
+val: capacete/validation
+test:
+
+names:
+  0: pessoa
+  1: capacete
